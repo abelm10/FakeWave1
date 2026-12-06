@@ -1,3 +1,4 @@
+dataset- in kaggle- https://www.kaggle.com/abelmathews69 get FakeWave audio dataset
 # Hindi Deepfake Audio Detector 
 
 Detects whether a Hindi voice clip is genuine or AI-generated (TTS / voice cloning).
